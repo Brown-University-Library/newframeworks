@@ -20,7 +20,7 @@
     <meta name="robots" content="noindex">
     {{- end }}
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    {{- with .Description | default ($.Param "description") }}
+    {{- with .Description | default (.Description) }}
     <meta name="description" content="{{ . }}">
     {{- end }}
     <meta name="keywords" content="Documentation, Hugo, Hugo Theme, Bootstrap" />
