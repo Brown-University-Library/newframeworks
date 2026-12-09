@@ -1,0 +1,36 @@
+.float-start {
+  margin-right: 1rem !important;
+  float: left;
+}
+
+.float-end {
+  margin-left: 1rem !important;
+  float: right;
+}
+.book-page .bertam-figure figcaption {
+  width: 200px; /* Or match this to the actual image width */
+  text-align: center;
+}
+
+.book-page figcaption {
+  font-size: small;
+  display: block;
+  caption-side: bottom;
+  width: 100%;
+  max-width: 600px;
+  margin-top: 10px;
+  text-align: center;
+  font-style: italic;
+}
+
+article:has(.headshot) {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap:1rem;
+  figure {
+    max-width: 30%;
+    text-align: center;
+  }
+}

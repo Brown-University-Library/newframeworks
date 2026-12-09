@@ -8,3 +8,4 @@ draft: false
 toc: true
 weight: 10
 ---
+Preserving born-digital work can be challenging because platforms, hardware, and software are often updated or replaced, changing and even degrading how the original art is displayed.

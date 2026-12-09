@@ -1,3 +1,5 @@
+github.com/alex-shpak/hugo-book v0.16.0 h1:9veKxTSbHfZBHrtarx2IMZPuL0Fm+Ztr6RfmmYiQSiE=
+github.com/alex-shpak/hugo-book v0.16.0/go.mod h1:3N2fYXAJzb31L13moUOXmPo2DC58VvQYJkGr9VniXfQ=
 github.com/colinwilson/lotusdocs v0.1.0 h1:oTC8pAYQp9XDNaUwE4SEY+id3ByNELxIIFrktYEGxYA=
 github.com/colinwilson/lotusdocs v0.1.0/go.mod h1:9zu2REJDi+zdPRcR5/bRYSUR7gkNF4NQLvV38SEoCP8=
 github.com/colinwilson/lotusdocs v0.2.0 h1:vG/frwOUKPRpF3xuXk177Pw73aFrFcT2zRgTI9FiiMY=
