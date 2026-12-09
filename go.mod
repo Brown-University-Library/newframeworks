@@ -1,8 +1,9 @@
 module github.com/Brown-University-Library/newframeworks
 
-go 1.23.0
+go 1.25
 
 require (
+	github.com/alex-shpak/hugo-book v0.16.0 // indirect
 	github.com/colinwilson/lotusdocs v0.2.0 // indirect
 	github.com/gohugoio/hugo-mod-bootstrap-scss/v5 v5.20300.20800 // indirect
 	github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000 // indirect

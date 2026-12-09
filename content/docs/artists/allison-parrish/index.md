@@ -9,7 +9,7 @@ toc: false
 weight: 20
 ---
 
-{{< figure src="IMG_9614.jpg" alt="A woman smiling" width="200" class="me-3 figure float-start">}}
+{{< figure src="thumbnail.jpg" alt="A woman smiling" width="200" class="me-3 figure float-start">}}
 
 Allison Parrish is a computer programmer, poet, and game designer whose teaching and practice address the unusual phenomena that blossom when language and computers meet. She is an Assistant Arts Professor at NYU’s Interactive Telecommunications Program.
 
