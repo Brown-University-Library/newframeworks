@@ -20,3 +20,25 @@ BookToC = false
 [services]
   [services.googleAnalytics]
     id = 'G-NXPV06ZJH9'
+
+[menu]
+[[menu.home]]
+  name = 'Artists'
+  pageRef = '/docs/artists'
+  weight = 10
+[[menu.home]]
+  name = 'Preservation Sketches'
+  pageRef = '/docs/preservation-sketches'
+  weight = 20
+[[menu.home]]
+  name = 'Future Directions'
+  url = '/docs/future-directions'
+  weight = 30
+[[menu.home]]
+  name = 'Meet the Team'
+  url = '/docs/team'
+  weight = 40
+[[menu.home]]
+  name = 'Contact'
+  url = '/docs/contact'
+  weight = 50
