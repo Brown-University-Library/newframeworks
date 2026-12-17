@@ -29,8 +29,8 @@ jobs:
         
       - name: Diagnose SFTP
         run: |
-          echo "--- 1. Testing TCP port 22 ---"
-          nc -vz -w 10 ${{ secrets.FTP_SERVER }} 22 || true
+          echo "--- 1. Testing TCP port 21 ---"
+          nc -vz -w 10 ${{ secrets.FTP_SERVER }} 21 || true
           echo "--- 2. Testing SSH handshake ---"
           ssh -vvv -o ConnectTimeout=10 -o BatchMode=yes -o StrictHostKeyChecking=no -p 22 ${{ secrets.FTP_USERNAME }}@${{ secrets.FTP_SERVER }} exit || true
       
@@ -41,7 +41,7 @@ jobs:
           # updated 29 April 2025
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          port: 2222
+          port: 21
           uploads: |
             ./public => /home/newframe/public_html/
           # uploads: |
