@@ -1,17 +1,22 @@
 baseURL = 'https://newframeworks.digitalscholarship.brown.edu'
 locale = 'en-us'
-title = 'New Frameworks to Preserve and Publish Born-Computational Art'
+title = 'New Frameworks  to Preserve and Publish Born-Computational Art'
 disableKinds = ['taxonomy', 'term']
 copyright = "A project of the [Center for Digital Scholarship](https://library.brown.edu/create/cds/), Brown University Library"
 
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
 
 [module]
-    [[module.imports]]
-        path = "github.com/alex-shpak/hugo-book"
-        disable = false
-    [[module.imports]]
-        path = "github.com/gohugoio/hugo-mod-bootstrap-scss/v5"
-        disable = false
+  [[module.imports]]
+      path = "github.com/alex-shpak/hugo-book"
+      disable = false
+  [[module.imports]]
+      path = "github.com/gohugoio/hugo-mod-bootstrap-scss/v5"
+      disable = false
 
 # hugo-book theme config
 BookTheme = "auto"
@@ -22,23 +27,23 @@ BookToC = false
     id = 'G-NXPV06ZJH9'
 
 [menu]
-[[menu.home]]
-  name = 'Artists'
-  pageRef = '/docs/artists'
-  weight = 10
-[[menu.home]]
-  name = 'Preservation Sketches'
-  pageRef = '/docs/preservation-sketches'
-  weight = 20
-[[menu.home]]
-  name = 'Future Directions'
-  url = '/docs/future-directions'
-  weight = 30
-[[menu.home]]
-  name = 'Meet the Team'
-  url = '/docs/team'
-  weight = 40
-[[menu.home]]
-  name = 'Contact'
-  url = '/docs/contact'
-  weight = 50
+  [[menu.home]]
+    name = 'Artists'
+    pageRef = '/docs/artists'
+    weight = 10
+  [[menu.home]]
+    name = 'Preservation Sketches'
+    pageRef = '/docs/preservation-sketches'
+    weight = 20
+  [[menu.home]]
+    name = 'Future Directions'
+    url = '/docs/future-directions'
+    weight = 30
+  [[menu.home]]
+    name = 'Meet the Team'
+    url = '/docs/team'
+    weight = 40
+  [[menu.home]]
+    name = 'Contact'
+    url = '/docs/contact'
+    weight = 50
