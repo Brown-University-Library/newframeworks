@@ -26,14 +26,7 @@ jobs:
 
       - name: List output files
         run: ls public
-        
-      - name: Diagnose SFTP
-        run: |
-          echo "--- 1. Testing TCP port 21 ---"
-          nc -vz -w 10 ${{ secrets.FTP_SERVER }} 21 || true
-          echo "--- 2. Testing SSH handshake ---"
-          ssh -vvv -o ConnectTimeout=10 -o BatchMode=yes -o StrictHostKeyChecking=no -p 22 ${{ secrets.FTP_USERNAME }}@${{ secrets.FTP_SERVER }} exit || true
-      
+            
       - name: newdeploy
         uses: Dylan700/sftp-upload-action@latest
         with:
