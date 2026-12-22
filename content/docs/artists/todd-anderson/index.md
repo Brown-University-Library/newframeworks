@@ -31,4 +31,4 @@ For this project specifically I was inspired by Elan Lee's alternate reality gam
 
 ## Preservation Sketch
 
-Read how we preserved [Todd Anderson's work, *An Experience*](docs/preservation-sketches/anderson/index.md).
+Read how we preserved [Todd Anderson's work, *An Experience*](/docs/preservation-sketches/anderson/).

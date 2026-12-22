@@ -38,4 +38,4 @@ Is hard to escape our initial historical mentors who we meet at our most formati
 
 ## Preservation Sketch
 
-Read how we preserved [Judd Morrissey's work, *My Name is Captain, Captain*](docs/preservation-sketches/morrissey/index.md).
+Read how we preserved [Judd Morrissey's work, *My Name is Captain, Captain*](/docs/preservation-sketches/morrissey/).
