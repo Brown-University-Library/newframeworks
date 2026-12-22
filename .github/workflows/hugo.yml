@@ -3,6 +3,11 @@ on:
   push:
     branches: [ master ]
 
+permissions:
+  contents: write   # push the built site to the deploy branch
+
+concurrency: deploy-branch
+
 jobs:
   deploy:
     if: github.repository_id == '707771755'
@@ -26,17 +31,21 @@ jobs:
 
       - name: List output files
         run: ls public
-            
-      - name: newdeploy
-        uses: Dylan700/sftp-upload-action@latest
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          # updated 29 April 2025
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          port: 21
-          uploads: |
-            ./public => /home/newframe/public_html/
-          # uploads: |
-          #   ./public => /home/newframe/www/
-          delete: 'true'
+
+      # Reclaim blocks GitHub's servers, so nothing here connects to it.
+      # A cron job on Reclaim (~/site-pull.sh) copies this branch to public_html.
+      - name: Publish to deploy branch
+        run: |
+          test -s public/index.html
+          export GIT_INDEX_FILE="$RUNNER_TEMP/deploy-index"
+          git --work-tree=public add -A -f .
+          tree="$(git write-tree)"
+          parent="$(git rev-parse -q --verify refs/remotes/origin/deploy || true)"
+          if [ -n "$parent" ] && [ "$tree" = "$(git rev-parse "$parent^{tree}")" ]; then
+            echo "Built site is unchanged"
+            exit 0
+          fi
+          export GIT_AUTHOR_NAME="github-actions[bot]" GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          commit="$(git commit-tree "$tree" ${parent:+-p "$parent"} -m "Build of $GITHUB_SHA")"
+          git push origin "$commit:refs/heads/deploy"
