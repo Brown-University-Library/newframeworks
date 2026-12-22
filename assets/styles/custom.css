@@ -1,3 +1,33 @@
+nav.horizontal>ul {
+  justify-content: space-between;
+  border-bottom: solid 1px rgba(0,0,0,0.25);
+  padding-bottom: 1rem;
+  a {
+    font-weight: 600;
+  }
+}
+.book-container {
+  padding-left: 2rem
+}
+
+.book-layout-landing {
+    --layout-max-width: 90vw;
+  background-image: url("/bear.png");
+  background-repeat: no-repeat;
+  background-position: 110%;
+  background-size: 50vw;
+  .book-page {
+    width: 50%;
+    margin-left: 0;
+  }
+  h1 {
+    font-size: 3.5rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 2rem 0 1rem;
+  }
+}
+
 .float-start {
   margin-right: 1rem !important;
   float: left;
@@ -7,6 +37,7 @@
   margin-left: 1rem !important;
   float: right;
 }
+
 .book-page .bertam-figure figcaption {
   width: 200px; /* Or match this to the actual image width */
   text-align: center;

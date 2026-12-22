@@ -26,7 +26,7 @@ jobs:
 
       - name: List output files
         run: ls public
-
+            
       - name: newdeploy
         uses: Dylan700/sftp-upload-action@latest
         with:
@@ -34,7 +34,7 @@ jobs:
           # updated 29 April 2025
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          port: 22
+          port: 21
           uploads: |
             ./public => /home/newframe/public_html/
           # uploads: |
